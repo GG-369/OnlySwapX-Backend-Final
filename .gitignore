@@ -1,0 +1,32 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper downloaded binary cache
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local temp
+tmp/
+temp/
+
